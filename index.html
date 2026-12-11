@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,28 +6,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Shingo Kodama</title>
-<meta name="description" content="Shingo Kodama: research on the reliability of safety and accountability mechanisms in generative models.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<meta name="description" content="Shingo Kodama — research on watermarking, machine unlearning, and interpretability in generative models.">
 
 <style>
   :root {
-    --bg: #f6f7f9;
-    --ink: #1b2430;
-    --muted: #55606e;
-    --accent: #2b4a9f;
-    --rule: #d5d9e0;
+    color-scheme: light dark;
+
+    --bg: #ffffff;
+    --ink: #222222;
+    --muted: #666666;
+    --accent: #244785;
   }
 
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #12161c;
-      --ink: #e6e9ee;
-      --muted: #9aa5b4;
-      --accent: #93acff;
-      --rule: #2c3440;
+      --bg: #171717;
+      --ink: #e4e4e4;
+      --muted: #aaaaaa;
+      --accent: #9bb8e8;
     }
   }
 
@@ -42,47 +40,60 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: "Newsreader", Georgia, "Times New Roman", serif;
-    font-size: 1.15rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
 
   main {
-    max-width: 72rem;
+    max-width: 80rem;
     margin: 0 auto;
-    padding: 4.5rem clamp(1.25rem, 4vw, 3rem) 5rem;
+    padding: 4rem clamp(1.25rem, 5vw, 4rem) 4rem;
+  }
+
+  header {
+    margin-bottom: 2.5rem;
   }
 
   h1 {
-    font-size: clamp(2.6rem, 8vw, 3.8rem);
+    font-size: clamp(2.2rem, 5vw, 2.8rem);
     font-weight: 400;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    margin: 0 0 0.6rem;
+    line-height: 1.15;
+    margin: 0 0 0.4rem;
   }
 
   .affil {
     color: var(--muted);
-    margin: 0 0 2.5rem;
+    font-size: 1.1rem;
+    margin: 0 0 0.8rem;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1.4rem;
+    row-gap: 0.35rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.95rem;
   }
 
   .lede {
-    font-size: 1.3rem;
-    line-height: 1.55;
-    margin: 0 0 3rem;
+    font-size: 1.15rem;
+    line-height: 1.65;
+    margin: 0 0 2.5rem;
   }
 
   h2 {
-    font-size: 1.15rem;
-    font-weight: 600;
-    margin: 0 0 1rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--rule);
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin: 0 0 1.1rem;
   }
 
   section {
-    margin-bottom: 3rem;
+    margin-bottom: 2.5rem;
   }
 
   dl {
@@ -91,7 +102,7 @@
 
   dt {
     font-weight: 600;
-    margin-top: 1.1rem;
+    margin-top: 1.25rem;
   }
 
   dt:first-child {
@@ -99,49 +110,42 @@
   }
 
   dd {
-    margin: 0.15rem 0 0;
-    color: var(--muted);
-  }
-
-  ul.links {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-
-  ul.links li {
-    margin-bottom: 0.4rem;
+    margin: 0.2rem 0 0;
   }
 
   a {
     color: var(--accent);
-    text-underline-offset: 0.2em;
-    text-decoration-thickness: 1px;
+    text-decoration: none;
   }
 
   a:hover {
-    text-decoration-thickness: 2px;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   a:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
-    border-radius: 2px;
-  }
-
-  .cv a {
-    font-weight: 600;
   }
 
   footer {
+    margin-top: 3.5rem;
     color: var(--muted);
-    font-size: 0.95rem;
+    font-size: 0.85rem;
   }
 
   @media (max-width: 600px) {
     main {
       padding-top: 2.5rem;
-      padding-bottom: 3rem;
+      padding-bottom: 2.5rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+    }
+
+    .links {
+      column-gap: 1rem;
     }
   }
 </style>
@@ -153,37 +157,63 @@
   <header>
     <h1>Shingo Kodama</h1>
     <p class="affil">Middlebury College</p>
+
+    <nav aria-label="Contact and profiles">
+      <ul class="links">
+        <li>
+          <a href="mailto:skodama@middlebury.edu">
+            Email
+          </a>
+        </li>
+        <li>
+          <a href="Shingo_Kodama_CV.pdf">
+            CV
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/smid5">
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/shingo-kodama-b0b633364/">
+            LinkedIn
+          </a>
+        </li>
+      </ul>
+    </nav>
   </header>
 
   <p class="lede">
-    I am interested in the reliability of safety and accountability mechanisms in generative models:
-    when we can trust them, and how they fail under adversarial pressure.
+    I am interested in the reliability of safety and accountability
+    mechanisms in generative models, particularly their robustness
+    under adversarial conditions.
   </p>
 
   <section>
     <h2>Research interests</h2>
+
     <dl>
       <dt>Watermarking</dt>
-      <dd>Designing novel watermarks and defenses against spoofing attacks.</dd>
+      <dd>
+        Designing novel watermarking methods and developing
+        defenses against spoofing attacks.
+      </dd>
+
       <dt>Unlearning</dt>
-      <dd>When unlearning can formally be guaranteed to be robust, and how to evaluate robustness against adversaries who try to recover what was removed.</dd>
+      <dd>
+        Establishing formal guarantees for machine unlearning
+        and evaluating its robustness against adversarial
+        recovery of removed knowledge.
+      </dd>
+
       <dt>Interpretability</dt>
-      <dd>Developing causal validation test and scaling from settings with known structure toward more realistic models.</dd>
+      <dd>
+        Developing causal validation tests and extending them
+        from controlled settings with known structure to
+        more realistic models.
+      </dd>
     </dl>
-  </section>
-
-  <section class="cv">
-    <h2>CV</h2>
-    <p><a href="Shingo_Kodama_CV.pdf">Download my CV (PDF)</a></p>
-  </section>
-
-  <section>
-    <h2>Contact and profiles</h2>
-    <ul class="links">
-      <li><a href="mailto:skodama@middlebury.edu">skodama@middlebury.edu</a></li>
-      <li><a href="https://github.com/smid5">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/shingo-kodama-b0b633364/">LinkedIn</a></li>
-    </ul>
   </section>
 
   <footer>
