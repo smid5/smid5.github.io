@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shingo Kodama</title>
+<meta name="description" content="Shingo Kodama: research on the reliability of safety and accountability mechanisms in generative models.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --ink: #1b2430;
+    --muted: #55606e;
+    --accent: #2b4a9f;
+    --rule: #d5d9e0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12161c;
+      --ink: #e6e9ee;
+      --muted: #9aa5b4;
+      --accent: #93acff;
+      --rule: #2c3440;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 5rem;
+  }
+  h1 {
+    font-size: clamp(2.6rem, 8vw, 3.8rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.6rem;
+  }
+  .affil { color: var(--muted); margin: 0 0 2.5rem; }
+  .lede { font-size: 1.3rem; line-height: 1.55; margin: 0 0 3rem; }
+  h2 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0 0 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+  section { margin-bottom: 3rem; }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 1.1rem; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 0.15rem 0 0; color: var(--muted); }
+  ul.links { list-style: none; margin: 0; padding: 0; }
+  ul.links li { margin-bottom: 0.4rem; }
+  a {
+    color: var(--accent);
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .cv a { font-weight: 600; }
+  footer { color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Shingo Kodama</h1>
+    <p class="affil">Your university or current affiliation</p>
+  </header>
+
+  <p class="lede">
+    I study the reliability of safety and accountability mechanisms in generative models:
+    when we can trust them, and how they fail under adversarial pressure.
+  </p>
+
+  <section>
+    <h2>Research interests</h2>
+    <dl>
+      <dt>Watermarking</dt>
+      <dd>Whether signals that mark generated content survive deliberate attempts to remove or forge them.</dd>
+      <dt>Unlearning</dt>
+      <dd>Whether removing knowledge from a model actually removes it, or only hides it from standard tests.</dd>
+      <dt>Causal validation in interpretability</dt>
+      <dd>Whether explanations of model behavior hold up when tested by intervention, not just correlation.</dd>
+    </dl>
+  </section>
+
+  <section class="cv">
+    <h2>CV</h2>
+    <p><a href="Shingo_Kodama_CV.pdf">Download my CV (PDF)</a></p>
+  </section>
+
+  <section>
+    <h2>Contact and profiles</h2>
+    <ul class="links">
+      <li><a href="mailto:you@example.edu">you@example.edu</a></li>
+      <li><a href="https://scholar.google.com/">Google Scholar</a></li>
+      <li><a href="https://github.com/">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+    </ul>
+  </section>
+
+  <footer>Last updated December 2026</footer>
+</main>
+</body>
+</html>
